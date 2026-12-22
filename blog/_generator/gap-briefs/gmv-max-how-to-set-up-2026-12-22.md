@@ -12,7 +12,7 @@ We should not compete on clicks. Our edge: precondition checks TikTok does not s
 
 ## Gap
 1. Opener was a teaser plus an anecdote. Fixed: sentence 1 lists preconditions and the setup sequence; anecdote moved down above the Operator note.
-2. Zero primary links. Added five tiktok.com links in a new requirements table and paragraph.
+2. Zero primary links. Added four tiktok.com links in a new requirements table and paragraph.
 3. Accuracy: step 2 said GMV Max can optimize for volume or an ROI floor. TikTok's setup pages show an ROI target (recommended or custom), so step 2 was rewritten. Step 3 now says TikTok states no minimum budget and labels the 5-7 day rule as ours.
 Verdict: real gap, opener plus sources. Does not overlap what-is-gmv-max-tiktok-shop (definition stays there, linked).
 
