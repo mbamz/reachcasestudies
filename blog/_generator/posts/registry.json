@@ -49,6 +49,7 @@
     ],
     "cta_pre": "Want a second read on <em>where your ad budget sits?</em>",
     "llms_summary": "A brand-operator guide to TikTok Shop ads: the five ad types TikTok lists (Product GMV Max, LIVE GMV Max, Product Shopping Ads, Video Shopping Ads, LIVE Shopping Ads), how to judge ad cost against unit economics, how paid and affiliate creator content interact, attribution caveats, a budget-order framework, and when to hand ads to an agency. Includes Reach case study results, no invented benchmarks.",
+    "date_modified": "2026-12-22",
     "excerpt": "TikTok lists five ad types for a Shop. Each one has a different job. Here is what each does, how cost should be judged, how paid and affiliate content feed each other, and where we would put the budget first.",
     "card_alt": "TikTok Shop Ads: Every Ad Type and Where the Budget Should Go"
   },
@@ -127,6 +128,7 @@
     ],
     "cta_pre": "Run this math on <em>your own catalog.</em>",
     "llms_summary": "A worked per-order TikTok Shop contribution margin at $30, $60 and $120 AOV: 6% referral fee (TikTok's published US rate) plus illustrative 15% affiliate commission, 20% GMV Max ad cost, 25% product cost and fixed fulfillment. Illustrative result: 17.3%, 23.2% and 25.7% margin. Affiliate rate and ad return move margin far more than the platform fee.",
+    "date_modified": "2026-12-22",
     "excerpt": "The referral fee is the smallest line on the page. Here is the per-order contribution margin at three price points, with affiliate commission and GMV Max ad cost in the stack, and the two levers that move it most.",
     "card_alt": "TikTok Shop Fee Calculator: The Per-Order Math Brands Actually Run"
   },
@@ -232,6 +234,7 @@
     ],
     "cta_pre": "Launch GMV Max <em>the right way, the first time.</em>",
     "llms_summary": "A step-by-step GMV Max setup checklist for TikTok Shop brands already doing real volume: the prerequisites to confirm before turning spend on (Business Center connection health, live organic and affiliate proof, product catalog readiness), the launch steps (goal and budget entry, guardrails, product selection), and what to watch in the first 30 days before scaling - anchored to three real case studies (a +112% GMV week-over-week recovery after a Business Center reconnect, a 45% month-over-month reallocation from $111K to $161K, and a first six-figure month of $100K in 26 days from stacking spend with promo and affiliates).",
+    "date_modified": "2026-12-22",
     "excerpt": "Turning GMV Max on is the easy part. Here's what has to be true before you flip the switch, the setup steps we actually walk brands through, and what to watch in the first 30 days before you scale the budget.",
     "card_alt": "How to Set Up GMV Max on TikTok Shop: The Launch Checklist We Actually Use"
   },
